@@ -1,2 +1,5 @@
-Setup Your Development Environment (Windows platform)
+# Setup Your Development Environment
+
+Install Visual Studio Code
+
 

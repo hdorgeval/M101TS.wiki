@@ -17,6 +17,8 @@ Then in the command prompt text box, start typing the word **command**.
 
 In the suggestion list, you should see : **Open New Command Prompt**.
 
-Click on  **Open New Command Prompt**.
+Click on  **Open New Command Prompt**. 
+
+Leave this command window opened; this commande window will be referred as the project's command window in the next wiki pages.
 
 

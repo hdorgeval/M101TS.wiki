@@ -43,3 +43,21 @@ Note:
 If you develop a server-side App (like a REST API) this default configuration file will have a specific content.
 If you develop a client-side App with Angular2, this default configuration file will also be specific and different from a server-side App.
 
+For a server-side App tsconfig.json should be like:
+
+{
+  "compilerOptions": {
+    "target": "es6",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "sourceMap": true,
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "removeComments": false,
+    "noImplicitAny": false,
+    "listFiles": true
+  },
+  "exclude": [
+    "node_modules"
+  ]
+}

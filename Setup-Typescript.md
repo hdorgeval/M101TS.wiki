@@ -7,6 +7,12 @@ _**npm install typescript --save-dev**_
 The _**--save-dev**_ option means that typescript is a dev dependency for your project. 
 It makes sense since you will develop all your App in TypeScript.
 
+Once installed, go back to the VS Code Project's Window and open the package.json file. You should see the following excerpt:
+
+`"devDependencies": {`
+    `"typescript": "^1.8.9"`
+  `}`
+
 
 
 

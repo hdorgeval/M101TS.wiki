@@ -13,6 +13,33 @@ Once installed, go back to the VS Code Project's Window and open the package.jso
     `"typescript": "^1.8.9"`
   `}`
 
+Though you will write your App using the TypeScript language, you need to compile it to plain old JavaScript.
+You can change the default behavior of the TypeScript compiler by adding a TypeScript configuration file at the root of the folder. This configuration file is named **_tsconfig.json_**.
+
+To initialize this file, go to the project's Command Window and type the following command:
+
+_**tsc --init**_
+
+Go back to the VS Code Project's Window and open the tsconfig.json file. You should see the following excerpt:
+
+`{`
+    `"compilerOptions": {`
+        `"module": "commonjs",`
+        `"target": "es5",`
+        `"noImplicitAny": false,`
+        `"sourceMap": false`
+    `},`
+    `"exclude": [`
+        `"node_modules"`
+    `]`
+`}`
 
 
+Hover the curso and try to change any field : notice that IntelliSense is doing a great job.
+
+To have a full explanation of the compiler options : [https://github.com/Microsoft/TypeScript/wiki/Compiler-Options](https://github.com/Microsoft/TypeScript/wiki/Compiler-Options)
+
+Note:
+If you develop a server-side App (like a REST API) this default configuration file will have a specific content.
+If you develop a client-side App with Angular2, this default configuration file will also be specific and different from a server-side App.
 

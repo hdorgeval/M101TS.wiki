@@ -4,8 +4,8 @@ Open the project's Command Window and type the following command:
 
 _**npm install typescript --save-dev**_
 
-The _**--save-dev**_ option means that typescript is dev dependency for your project. 
-It makes sense since you will develop in TypeScript all your App.
+The _**--save-dev**_ option means that typescript is a dev dependency for your project. 
+It makes sense since you will develop all your App in TypeScript.
 
 
 

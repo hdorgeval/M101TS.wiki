@@ -45,19 +45,19 @@ If you develop a client-side App with Angular2, this default configuration file 
 
 For a server-side App tsconfig.json should be like:
 
-`{
-"compilerOptions": {
-    "target": "es6",
-    "module": "commonjs",
-    "moduleResolution": "node",
-    "sourceMap": true,
-    "emitDecoratorMetadata": true,
-    "experimentalDecorators": true,
-    "removeComments": false,
-    "noImplicitAny": false,
-    "listFiles": true
-  },
-  "exclude": [
-    "node_modules"
-  ]
-}`
+`{`
+  `"compilerOptions": {`
+    `"target": "es6",`
+    `"module": "commonjs",`
+    `"moduleResolution": "node",`
+    `"sourceMap": true,`
+    `"emitDecoratorMetadata": true,`
+    `"experimentalDecorators": true,`
+    `"removeComments": false,`
+    `"noImplicitAny": false,`
+    `"listFiles": true`
+  `},`
+  `"exclude": [`
+    `"node_modules"`
+  `]`
+`}`

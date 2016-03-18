@@ -41,6 +41,6 @@ Type Enter for each prompt (maybe you will have to type a new name for your proj
 
 Go back to Project's VS Code Window and notice that the package.json file has been automatically imported in the project Explorer pane. Click on the package.json file in the Explorer pane to show/edit this file.
 
-Next steps will consist of installing all dependencies that we will rely on within VS Code.
+Next steps will consist of installing all dependencies that you have to rely on within VS Code in order to build a MEAN App.
  
 

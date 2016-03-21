@@ -30,19 +30,16 @@ Go back to the VS Code Project's Window and open the typings.json file. You shou
 `}`
 
 To search for definition .d.ts files of a specific package, type the following command in the the project's Command Window:
-
-_**typings search <package name>**_
+_**typings search `<package name>`**_
 
 If this command does not return a result with the exact package name try the following command:
-
 _**typings search `<package name>` --ambient**_
 
 
 For example to search definition files for Node.js itself, type the following command:
-
 _**typings search node**_
 
-You will have no result for an exact match on node. Try the command:
+You will have no result for an exact match on node. Then, try the command:
 _**typings search node --ambient**_
 
 You receive a list of result with an exact match for node.

@@ -19,6 +19,6 @@ You can change the default behavior of the IntelliSense by adding a Typings conf
 
 To initialize this file, go to the project's Command Window and type the following command:
 
-_**typings --init**_
+_**typings init**_
 
 Go back to the VS Code Project's Window and open the typings.json file.

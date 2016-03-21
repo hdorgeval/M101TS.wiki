@@ -48,7 +48,7 @@ _**typings search node --ambient**_
 You receive a list of result with an exact match for node.
 
 ### Install IntelliSense for Node.js
-In the project's Command Window and type the following command: 
+In the project's Command Window, type the following command: 
 _**typings install node --save --ambient**_
 
 Go back to the VS Code Project's Window and open the typings.json file. You should see the following excerpt:
@@ -64,7 +64,7 @@ Go back to the VS Code Project's Window and open the typings.json file. You shou
 
 
 ### Install or re-install all definition files declared in typings.json file 
-In the project's Command Window and type the following command: 
+In the project's Command Window, type the following command: 
 _**typings install**_
 
 

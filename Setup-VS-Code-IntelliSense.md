@@ -33,13 +33,16 @@ To search for definition .d.ts files of a specific package, type the following c
 _**typings search `<package name>`**_
 
 If this command does not return a result with the exact package name try the following command:
+
 _**typings search `<package name>` --ambient**_
 
 
 For example to search definition files for Node.js itself, type the following command:
+
 _**typings search node**_
 
 You will have no result for an exact match on node. Then, try the command:
+
 _**typings search node --ambient**_
 
 You receive a list of result with an exact match for node.

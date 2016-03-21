@@ -21,4 +21,55 @@ To initialize this file, go to the project's Command Window and type the followi
 
 _**typings init**_
 
-Go back to the VS Code Project's Window and open the typings.json file.
+Go back to the VS Code Project's Window and open the typings.json file. You should see the following excerpt:
+
+`{`
+  `"name": "m101js",`
+  `"dependencies": {},`
+  `"devDependencies": {}`
+`}`
+
+To search for definition .d.ts files of a specific package, type the following command in the the project's Command Window:
+
+_**typings search <package name>**_
+
+If this command does not return a result with the exact package name try the following command:
+
+_**typings search <package name> --ambient**_
+
+
+For example to search definition files for Node.js itself, type the following command:
+
+_**typings search node**_
+
+You will have no result for an exact match on node. Try the command:
+_**typings search node --ambient**_
+
+You receive a list of result with an exact match for node.
+
+### Install IntelliSense for Node.js
+In the project's Command Window and type the following command: 
+_**typings install node --save --ambient**_
+
+Go back to the VS Code Project's Window and open the typings.json file. You should see the following excerpt:
+
+`{`
+  `"name": "m101js",`
+  `"dependencies": {},`
+  `"devDependencies": {},`
+  `"ambientDependencies": {`
+    `"node": "github:DefinitelyTyped/DefinitelyTyped/node/node.d.ts#315f5612ceb4de6f1f81f8cf49878084ea3f364a"`
+  `}`
+`}`
+
+
+### Install or re-install all definition files declared in typings.json file 
+In the project's Command Window and type the following command: 
+_**typings install**_
+
+
+
+
+
+
+

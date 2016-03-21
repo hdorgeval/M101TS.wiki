@@ -1,6 +1,6 @@
 TSLint is a code quality tool for TypeScript.
 
-Open the project's Command Window and type the following command:
+From VS Code Command Palette, open the project's Command Window and type the following command:
 
 _**npm install tslint --save-dev**_
 

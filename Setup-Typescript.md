@@ -61,3 +61,15 @@ For a server-side App tsconfig.json should be like:
     `"node_modules"`
   `]`
 `}`
+
+You must also create a jsconfig.json file at the root of the project folder. 
+Setup its content to be:
+
+`{`
+    `"compilerOptions": {`
+        `"module": "commonjs"`
+    `},`
+    `"exclude": [`
+        `"node_modules"`
+    `]`
+`}`

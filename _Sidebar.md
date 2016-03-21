@@ -4,6 +4,7 @@ Setup (From Scratch) Your Development Environment (Windows)
 * [Install Visual Studio Code](https://github.com/hdorgeval/M101JS/wiki/Setup-Visual-Studio-Code-(Windows-platform))
 * [Create a VS Code Project](https://github.com/hdorgeval/M101JS/wiki/Create-a-VS-Code-Project)
 * [Setup TypeScript](https://github.com/hdorgeval/M101JS/wiki/Setup-Typescript)
+* [Setup TSLint](https://github.com/hdorgeval/M101JS/wiki/Setup-TSLint)
 
 
 

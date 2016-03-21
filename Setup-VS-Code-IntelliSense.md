@@ -68,8 +68,26 @@ In the project's Command Window, type the following command:
 _**typings install**_
 
 
+### Setup TypeScript IntelliSense to target either the browser definition files or the main definition files
 
+Each time you install a definition file, you end up with a typings folder at the project's root directory. This folder contains two files: a main.d.ts file and a browser.d.ts.
+Each of these files is a summary of all available installed definition files within the project's folder.
+These two files are exclusive
+You must explicitely tell the Typescript Intellisense and Compiler which one to take. To do this you must modify the excluse section of the tsconfig.json file.
+For example if you are developping a server-side App (like a REST API) tsconfig should be similar to the following excerpt:
 
+`{`
+    `"compilerOptions": {`
+        `...`
+    `},`
+    `"exclude": [`
+        `"node_modules",`
+        `"typings/main",`
+        `"typings/browser",`
+        `"typings/browser.d.ts"`
+    `]`
+`}`
+ 
 
 
 

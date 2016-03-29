@@ -17,12 +17,12 @@ Create a new file at the root directory of the project. Name this file _**mongod
 
 Copy the following content in mongodb.conf:
 
-systemLog:
-   verbosity: 0
-   destination: file
-   path: 'c:\mongodb\mongod.log'
-   logAppend: true
-   logRotate: "rename"
+systemLog: 
+   verbosity: 0 
+   destination: file 
+   path: 'c:\mongodb\mongod.log' 
+   logAppend: true 
+   logRotate: "rename" 
    timeStampFormat: "iso8601-local"
 storage:
    dbPath : 'c:\mongodb\data'

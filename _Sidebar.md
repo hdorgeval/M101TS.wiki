@@ -6,6 +6,7 @@ Setup (From Scratch) Your Development Environment (Windows)
 * [Setup TypeScript](https://github.com/hdorgeval/M101JS/wiki/Setup-Typescript)
 * [Setup TSLint](https://github.com/hdorgeval/M101JS/wiki/Setup-TSLint)
 * [Setup VS Code IntelliSense](https://github.com/hdorgeval/M101JS/wiki/Setup-IntelliSense)
+* [Install Mongodb](https://github.com/hdorgeval/M101JS/wiki/Setup-Mongodb-(Windows-platform))
 
 
 
